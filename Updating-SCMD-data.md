@@ -5,7 +5,7 @@ The NHS BSA releases new provisional SCMD data each month via the Open Data Port
 1) Lookout for new data on the [Open Data Portal](https://opendata.nhsbsa.net/dataset/secondary-care-medicines-data-indicative-price) - new data is normally added around the middle of each month. You can register to receive notifications when new data is uploaded, but this doesn't always seem to be reliable.  
 _Look to automate this in future_  
 
-2) Tag Louis in Slack on #openprescribing-hospital to notify him when the data is available and ask him to start importing it.  
+2) Tag Louis in Slack on #op-hospitals to notify him when the data is available and ask him to start importing it.  
 _Look to expand who can do this_  
 
 3) When data is imported post on Slack tagging Chris and Vicky to check that the new data looks sensible on OpenPrescribing Hospitals; there should be no extreme unexpected changes. Do this by looking at a few measures at ICB and region level for an area you are familiar with. If the data looks unusual, discuss with the wider team to consider whether there could be any bugs in the latest import.  
