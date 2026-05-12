@@ -10,7 +10,7 @@ To use these you can copy the measure SQL into BigQuery then just add `scmd_dmd_
 
 
 ### Example
-This https://github.com/bennettoxford/openprescribing-hospitals/blob/1f9ee82d779101c7d539db35d71a3134095ebc55/viewer/measures/dapagliflozin/vmps.sql becomes:
+As an example [this measure](https://github.com/bennettoxford/openprescribing-hospitals/blob/1f9ee82d779101c7d539db35d71a3134095ebc55/viewer/measures/dapagliflozin/vmps.sql) becomes:
 
 ```
 SELECT DISTINCT
